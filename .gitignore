@@ -1,0 +1,16 @@
+# 默认忽略所有文件，防止误传源码
+*
+
+# 只允许上传公开说明文件
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE
+
+# 如果以后有公开文档，可以放 docs 目录
+!docs/
+!docs/**
+
+# 如果以后有公开图片，可以放 images 目录
+!images/
+!images/**
